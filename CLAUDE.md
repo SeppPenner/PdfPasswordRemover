@@ -46,7 +46,7 @@ dotnet build src/PdfPasswordRemover.sln
 There are no unit tests in this repository, so there is nothing to `dotnet test`. A behaviour
 change is verified by running the app and by building the installer, see the last two bullets.
 
-- Single target framework `net10.0-windows`, no multi-targeting. The project is `WinExe` with
+- Single target framework `net11.0-windows`, no multi-targeting. The project is `WinExe` with
   `UseWindowsForms`, so it only builds on Windows. `RuntimeIdentifiers` is `win-x64`.
 - All build properties live directly in `PdfPasswordRemover.csproj`. There is **no**
   `Directory.Build.props` in this repository.
